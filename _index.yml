@@ -23,6 +23,10 @@ product-family:
       url: ../data-services-backup-recovery/index.html
       summary: "Protect and recover your ONTAP resources."
       tags: all, data services
+    - title: "NetApp Disaster Recovery"
+      url: ../data-services-disaster-recovery/index.html
+      summary: "Execute a complete disaster protection solution for your VMware workloads."
+      tags: all, data services
     - title: "NetApp Console local deployment API documentation"
       url: ../console-local-automation/index.html
       summary: "Programmatically administer and manage your NetApp Console local deployment and storage resources using the NetApp Console local deployment API."
